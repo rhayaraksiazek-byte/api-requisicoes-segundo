@@ -7,7 +7,7 @@ const port = 3000;
 app.use(express.json());
 
 
-<<<<<<< HEAD
+
 //http://localhost:3000/saudacao?nome=cristiano 
 app.get("/saudacao",(req,res)=>{
     const nome = req.query.nome;
@@ -72,7 +72,7 @@ app.listen(port,() => {
 
     console.log(`servidor rodando em http://localhost:${port}`)
 })
-=======
+
 //http://localhost:3000/saudacao?nome=maria
 app.get("/saudacao",(req,res)=>{
     const nome = req.query.nome;
@@ -110,4 +110,4 @@ app.post("/imc",(req,res) =>{
 //finalzao
 app.listen(port,() =>{
     console.log(`servidor rodando em http://localhost:${port}`)
->>>>>>> 277702ede56a28b7393e345e248b1c120880cabd
+})
